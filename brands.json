@@ -5,10 +5,10 @@
     "free_days": 0
   },
   "brands": {
-    "spinhub": {
-      "name": "SpinHub",
+    "winspin": {
+      "name": "WinSpin",
       "min_deposit": "40 €",
-      "link": "https://on.spinhub100.com/promoRedirect?key=ej0xMzUyNTU2NCZsPTEzNTI1MDA3JnA9NjI3NA%3D%3D",
+      "link": "https://record.mematoaffiliates.com/_lCgEhO7zc87pmBZnWZCuJGNd7ZgqdRLk/54/",
       "subid_param": "",
       "note": ""
     },
@@ -39,13 +39,13 @@
       "code": "lt",
       "title": "Lietuva",
       "emoji": "🇱🇹",
-      "brands": ["spinhub", "spartibet", "voxcasino", "ggbet"]
+      "brands": ["winspin", "spartibet", "voxcasino", "ggbet"]
     },
     {
       "code": "other",
       "title": "Kita šalis",
       "emoji": "🌍",
-      "brands": ["spinhub", "spartibet", "voxcasino", "ggbet"]
+      "brands": ["winspin", "spartibet", "voxcasino", "ggbet"]
     }
   ]
 }
